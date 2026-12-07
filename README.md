@@ -1,7 +1,6 @@
 # P4: Packet Capture and Analysis
 
 - Name: Adnan Maksic
-- Email: adnan.maksic06@gmail.com
 - Class: CS525
 
 ## Overview
